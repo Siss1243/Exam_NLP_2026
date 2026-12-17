@@ -1,0 +1,24 @@
+# =============================================================================
+# NLP EXAM 2026 - PYTHON REQUIREMENTS
+# =============================================================================
+# Development environment: Python 3.12
+# Install with: bash setup_env.sh
+# spaCy model: python -m spacy download en_core_web_sm
+
+
+#DEPENDENCIES
+kagglehub==1.0.3
+matplotlib==3.8.4
+numpy==2.5.5
+pandas==3.1.1
+scikit_learn==1.9.1
+scipy==1.18.1
+spacy==3.8.18
+statsmodels==0.15.0
+tqdm==4.70.1
+pyarrow==26.0.1
+pytest==9.2.0
+
+
+
+

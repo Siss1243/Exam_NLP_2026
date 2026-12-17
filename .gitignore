@@ -1,0 +1,42 @@
+# Python environments
+env/
+venv/
+.venv/
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local development files
+.vscode/
+.idea/
+*.code-workspace
+trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Credentials and environment variables
+.env
+.env.*
+kaggle.json
+
+# Downloaded and generated datasets
+data/kaggle_download/
+data/raw/
+data/prepared/
+
+# Alternative-domain analysis outputs
+output/**/math_co/
+output/**/cs_lg/
+output/**/all/
+output/**/quant_custom/
+
+# Large intermediate feature datasets
+#output/features/
+
+# Temporary files
+*.tmp
+*.log

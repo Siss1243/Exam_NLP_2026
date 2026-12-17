@@ -1,0 +1,2 @@
+start_year,end_year,n_years,slope_per_year,intercept,r_squared,start_value,end_value,absolute_change,percent_change,permutation_p_value,n_permutations,n_features
+2016,2026,11,-0.10459664517458164,14.983942996405919,0.7849880501849562,15.119531489094848,14.099826928608316,-1.0197045604865327,-6.74428676061826,0.00039996000399960006,10000,15

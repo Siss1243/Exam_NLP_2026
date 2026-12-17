@@ -1,0 +1,16 @@
+dimension,feature,length_variable,n_valid,spearman_rho
+lexical,mattr,prose_word_count,65054,0.06917561260771045
+lexical,content_word_ratio,prose_word_count,65054,0.05459867552776311
+lexical,mean_word_length,prose_word_count,65054,0.012350618353397064
+structural,mean_sentence_length,prose_word_count,65054,0.20984555338924576
+structural,mean_dependency_length,prose_word_count,65054,0.1410535568990664
+structural,lexical_overlap,prose_word_count,65048,0.016350826580906683
+grammatical,noun_ratio,prose_word_count,65054,0.016894709411500824
+grammatical,verb_ratio,prose_word_count,65054,0.0021457994382178755
+grammatical,adjective_ratio,prose_word_count,65054,0.007324444587372953
+grammatical,passive_rate,prose_word_count,65054,-0.019924169192396295
+grammatical,first_person_pronoun_rate,prose_word_count,65054,-0.12290759867114756
+grammatical,pos_ngram_entropy,prose_word_count,65054,0.4459061400123763
+punctuation,comma_rate,prose_word_count,65054,0.18529614498680344
+punctuation,dash_rate,prose_word_count,65054,0.026569656158527175
+punctuation,parenthesis_rate,prose_word_count,65054,0.12156609989990586
